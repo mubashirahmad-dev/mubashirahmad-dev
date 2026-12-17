@@ -11,7 +11,7 @@
   <a href="https://portfolio-nextjs-taupe-eight.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-FF6C37?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://github.com/mrjanjua16">
+  <a href="https://github.com/mubashirahmad-dev">
     <img src="https://img.shields.io/badge/GitHub-12100E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 
@@ -32,6 +32,7 @@ Currently, I'm expanding my engineering expertise towards **AI Engineering and S
 I enjoy taking ownership of complex engineering problems, learning new technologies, and turning business requirements into reliable software solutions.
 
 **Areas of Interest**
+
 - Enterprise Software Engineering
 - Frontend & Backend Architecture
 - Distributed Systems & Scalable APIs
@@ -128,6 +129,7 @@ I enjoy taking ownership of complex engineering problems, learning new technolog
 </div>
 
 **Exploring & Building:**
+
 - Multi-provider LLM integration and unified AI interfaces.
 - LLM provider abstraction and model configuration.
 - Retrieval-Augmented Generation (RAG) pipelines.
@@ -151,7 +153,7 @@ I enjoy taking ownership of complex engineering problems, learning new technolog
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git- F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 
 </div>
@@ -165,24 +167,24 @@ I enjoy taking ownership of complex engineering problems, learning new technolog
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/mrjanjua16/mrjanjua16/blob/main/assets/frontend.gif" width="100%" alt="Frontend Engineering"/>
+      <img src="https://github.com/mubashirahmad-dev/mubashirahmad-dev/blob/main/assets/frontend.gif" width="100%" alt="Frontend Engineering"/>
       <h3>Frontend Engineering</h3>
       Building enterprise-grade applications with React, TypeScript, Angular, and Vue. Focused on scalable component architecture, state management, performance, and maintainable codebases.
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/mrjanjua16/mrjanjua16/blob/main/assets/backend.gif" width="100%" alt="Backend Engineering"/>
+      <img src="https://github.com/mubashirahmad-dev/mubashirahmad-dev/blob/main/assets/backend.gif" width="100%" alt="Backend Engineering"/>
       <h3>Backend Engineering</h3>
       Designing and developing backend services, REST APIs, business logic, integrations, and database-driven applications using C#/.NET and Node.js.
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/mrjanjua16/mrjanjua16/blob/main/assets/database.gif" width="100%" alt="AI Engineering"/>
+      <img src="https://github.com/mubashirahmad-dev/mubashirahmad-dev/blob/main/assets/database.gif" width="100%" alt="AI Engineering"/>
       <h3>AI & LLM Engineering</h3>
       Exploring LLM-powered applications, RAG infrastructure, embeddings, vector search, document intelligence, and multi-provider AI integrations.
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/mrjanjua16/mrjanjua16/blob/main/assets/backend.gif" width="100%" alt="Software Architecture"/>
+      <img src="https://github.com/mubashirahmad-dev/mubashirahmad-dev/blob/main/assets/backend.gif" width="100%" alt="Software Architecture"/>
       <h3>Software Architecture</h3>
       Applying Vertical Slice Architecture, separation of concerns, dependency injection, modular design, API contracts, and scalable engineering principles.
     </td>
@@ -228,20 +230,20 @@ My ongoing engineering focus is on:
 
 <div align="center">
 
-  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=mrjanjua16&no-frame=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
+  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=mubashirahmad-dev&no-frame=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
 
   <br/><br/>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=mrjanjua16&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mrjanjua16&hide_border=true&theme=transparent" height="165" alt="GitHub Streak"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=mubashirahmad-dev&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mubashirahmad-dev&hide_border=true&theme=transparent" height="165" alt="GitHub Streak"/>
 
   <br/><br/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrjanjua16&layout=compact&hide_border=true&theme=transparent" height="160" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashirahmad-dev&layout=compact&hide_border=true&theme=transparent" height="160" alt="Top Languages"/>
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrjanjua16&theme=react&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubashirahmad-dev&theme=react&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
 
 </div>
 
@@ -254,7 +256,7 @@ My ongoing engineering focus is on:
   <a href="https://portfolio-nextjs-taupe-eight.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://github.com/mrjanjua16">
+  <a href="https://github.com/mubashirahmad-dev">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 
@@ -266,7 +268,7 @@ My ongoing engineering focus is on:
 
   <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=mrjanjua16&color=00AEFF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=mubashirahmad-dev&color=00AEFF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
